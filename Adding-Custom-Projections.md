@@ -17,9 +17,9 @@ Open a new tab and paste your data into cell $A$1
 
 
 ## Using VLOOKUP  
-Once your projections are imported or copied you can use a vlookup formula in cell B2 of the "Custom Projections" tab. Example: `=IFERROR(VLOOKUP(A2,Sheet1!$D$2:$I$300,6,FALSE),0)`  
+Once your projections are imported or copied you can use a VLOOKUP formula in cell B2 of the "Custom Projections" tab. Example: `=IFERROR(VLOOKUP(A2,Sheet1!$D$2:$I$300,6,FALSE),0)`. If you are new to Excel and VLOOKUP then here is a great website that explains it: https://www.excelfrog.com/vlookup 
 ![Vlookup](http://i.imgur.com/xxf9m6m.png)  
 
-Drag your formula down to the bottom of the names. You will probably get a lot of 0's. This means that vlookup didn't find a match for the player. Either the projections didn't have that player in the database (typically with defenses) or the players name is spelled differently. This will be the case with many players (Ex: `Le'veon Bell` vs. `LeVeon bell`. My suggestion is to manually go through the important players and manually type in their projection. **Warning:** changing the name in the Player column to match your source projections can result in the spreadsheet not recognizing that player during optimizations.  
+Drag your formula down to the bottom of the names. You will probably get a lot of 0's. This means that VLOOKUP didn't find a match for the player. Either the projections didn't have that player in the database (typically with defenses) or the players name is spelled differently. This will be the case with many players (Ex: `Le'veon Bell` vs. `LeVeon bell`. My suggestion is to manually go through the important players and manually type in their projection. **Warning:** changing the name in the Player column to match your source projections can result in the spreadsheet not recognizing that player during optimizations.  
 
 Now that your custom projections are entered, you can go back to the "Dashboard" tab and hit the "Update Sheet" button. The "My Team" page will update with your projections. 
