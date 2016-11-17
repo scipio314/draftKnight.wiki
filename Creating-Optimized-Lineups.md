@@ -1,6 +1,6 @@
 After you have your player pool downloaded and the My Team page is showing the updated salaries and point projections you can begin creating optimized lineups.  
 
-**viewing results**  
+**Viewing Results**  
 Results are generated in two locations.  
 1. A .csv file saved to your computer  
 2. In the "Optimization Results" tab  
