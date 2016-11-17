@@ -4,6 +4,6 @@
 2) Select the "Upload Lineups" Button  
 ![Upload Lineups](http://i.imgur.com/WYw2OXP.png)  
 3) Select "NFL", Select the slate you want, Right click download button, and copy link address  
-![Copy Link Addresss](http://i.imgur.com/IdYlxrf.png)  
+![Copy Link Address](http://i.imgur.com/IdYlxrf.png)  
 4) Click on the 'Player Pool' button and paste URL from step 3 into the box  
 ![Paste URL](http://i.imgur.com/n1YHJg2.png)  
