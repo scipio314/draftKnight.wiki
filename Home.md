@@ -1,6 +1,6 @@
 Welcome to the draftKnight wiki!
 
-[1. Download the DraftKings player pool](https://github.com/scipio314/draftKnight/wiki/Downloading-the-DraftKings-Player-Pool)
+[1. Download the DraftKings player pool](https://github.com/scipio314/draftKnight/wiki/-1.0--Downloading-the-DraftKings-Player-Pool)
 
 [2. Add Custom Projections](https://github.com/scipio314/draftKnight/wiki/Adding-Custom-Projections)  
 
