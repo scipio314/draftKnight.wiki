@@ -4,7 +4,7 @@ Before you can use this spreadsheet you must download and install [OpenSolver](h
 
 [1. Download the DraftKings player pool](https://github.com/scipio314/draftKnight/wiki/-1.0--Downloading-the-DraftKings-Player-Pool)
 
-[2. Add Custom Projections](https://github.com/scipio314/draftKnight/wiki/2.0-Adding-Custom-Projections)  
+[2. Add Custom Projections (Optional)](https://github.com/scipio314/draftKnight/wiki/2.0-Adding-Custom-Projections)  
 
 [3. Create Optimized Lineups](https://github.com/scipio314/draftKnight/wiki/3.0-Creating-Optimized-Lineups)
 
