@@ -4,4 +4,6 @@ Welcome to the draftKnight wiki!
 
 [Creating Optimized Lineups](https://github.com/scipio314/draftKnight/wiki/Creating-Optimized-Lineups)
 
-[Upload lineups to DraftKings](https://github.com/scipio314/draftKnight/wiki/Uploading-to-DraftKings)
+[Upload lineups to DraftKings](https://github.com/scipio314/draftKnight/wiki/Uploading-to-DraftKings)  
+
+[Add Custom Projections](https://github.com/scipio314/draftKnight/wiki/Adding-Custom-Projections)  
